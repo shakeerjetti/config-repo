@@ -1,5 +1,5 @@
 eureka:
-  cleint:
+  client:
     service-url:
         defaultZone: http://localhost:8761/eureka/
 
@@ -7,15 +7,11 @@ management:
   endpoints:
     web:
       exposure:
-        include: *
+        include: health,info,prometheus
   endpoint:
     prometheus:
       enabled: true
-  metrics:
-    export:
-      prometheus: true
-        enabled: true
-    
+  
   
       
   
